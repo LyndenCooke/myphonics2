@@ -1,8 +1,3 @@
-import { loadStripe } from '@stripe/stripe-js';
-
-// TODO: Replace with your actual Stripe publishable key
-const stripePromise = loadStripe(import.meta.env.VITE_STRIPE_PUBLISHABLE_KEY || '');
-
 export const generateBookPreview = async (bookData) => {
     // Mock API call to backend
     return new Promise((resolve) => {

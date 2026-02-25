@@ -25,6 +25,7 @@ stripe>=10.0.0             # Payment processing
 # Utilities
 python-dotenv>=1.0.0       # Environment variable loading
 pydantic>=2.9.0            # Data validation and settings
+email-validator>=2.1.0     # Required by pydantic EmailStr
 
 # Testing
 pytest>=8.3.0
