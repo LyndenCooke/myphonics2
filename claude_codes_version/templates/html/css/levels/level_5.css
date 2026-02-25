@@ -1,0 +1,21 @@
+/* Level 5: Royal Purple - Split Sounds */
+:root {
+    --level-colour: #8B5CF6;
+    --level-colour-light: #EDE9FE;
+}
+
+.book {
+    --level-colour: #8B5CF6;
+    --level-colour-light: #EDE9FE;
+}
+
+/* Level 5 uses smaller text for more content */
+.story-page .text-area p {
+    font-size: 16pt;
+    line-height: 1.5;
+}
+
+/* Sentence writing worksheet */
+.worksheet-content .sentence-line {
+    font-size: 14pt;
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        :root {
+            --level-colour: {
+                    {
+                    LEVEL_COLOUR
+                }
+            }
+
+            ;
+        }
+    </style>
+    <link rel="stylesheet" href="styles.css">
+    <title>Green Words</title>
+</head>
+
+<body>
+    <div class="page words-page green-words-page">
+        <h2>Green Words</h2>
+        <p>
+            You can sound these out! They are decodable.
+        </p>
+
+        <div class="words-grid">
+            <!-- The assembly script will inject the decodable words here. 
+           E.g. <span class="word-item">cat</span> <span class="word-item">dog</span> -->
+            {{GREEN_WORDS_LIST}}
+        </div>
+    </div>
+</body>
+
+</html>

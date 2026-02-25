@@ -1,0 +1,21 @@
+/* Level 3: Leaf Green - Longer Sounds */
+:root {
+    --level-colour: #22C55E;
+    --level-colour-light: #DCFCE7;
+}
+
+.book {
+    --level-colour: #22C55E;
+    --level-colour-light: #DCFCE7;
+}
+
+/* Level 3 uses medium text */
+.story-page .text-area p {
+    font-size: 18pt;
+    line-height: 1.6;
+}
+
+/* Word writing worksheet */
+.worksheet-content .word-to-write {
+    font-size: 20pt;
+}

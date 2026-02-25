@@ -1,0 +1,234 @@
+{
+  "template_id": "lost_thing",
+  "template_name": "The Lost Thing",
+  "core_arc": "Child finds something that does not belong to them and goes on a short journey to return it to its owner.",
+  "emotional_beat": "Responsibility and kindness",
+  "book_structure": {
+    "total_pages": 16,
+    "page_breakdown": {
+      "page_1": "Front cover",
+      "page_2": "Guide for Grown-Ups",
+      "page_3": "Phonics Chart",
+      "pages_4_to_11": "Story (8 pages)",
+      "page_12": "Green Words",
+      "page_13": "Red Words",
+      "page_14": "Questions to Talk About",
+      "page_15": "Writing Practice",
+      "page_16": "Back Cover"
+    }
+  },
+  "personalisation_slots": {
+    "NAME": "Child's first name",
+    "FRIEND": "Friend or sibling name (optional — defaults to a generated name if blank)",
+    "LOCATION": "Setting — park, school, street, garden (mapped from parent's input)",
+    "INTEREST": "Used to flavour the lost item and setting details",
+    "LOST_ITEM": "Derived from interest — e.g., dinosaurs → toy dinosaur, football → red football boot",
+    "OWNER": "The person who lost the item — generated name appropriate to setting",
+    "WEATHER": "Weather for the day — sunny, warm, bright (decodable at level)"
+  },
+  "scenes": [
+    {
+      "page": 4,
+      "scene_number": 1,
+      "outline": "[NAME] is at [LOCATION]. It is a [WEATHER] day. [NAME] is happy.",
+      "illustration_brief": "[NAME] standing in [LOCATION], smiling, looking around. Bright, friendly setting. Establish the character's appearance for consistency across all pages.",
+      "emotional_tone": "contentment, normal day",
+      "image_slot": "{{PAGE_1_IMAGE}}"
+    },
+    {
+      "page": 5,
+      "scene_number": 2,
+      "outline": "[NAME] sees something on the ground. It is a [LOST_ITEM]. [NAME] picks it up.",
+      "illustration_brief": "[NAME] bending down to look at [LOST_ITEM] on the ground. Curious expression. Same character design as Scene 1.",
+      "emotional_tone": "curiosity, discovery",
+      "image_slot": "{{PAGE_2_IMAGE}}"
+    },
+    {
+      "page": 6,
+      "scene_number": 3,
+      "outline": "[NAME] looks at the [LOST_ITEM]. 'This is not mine,' says [NAME]. 'I must find who it belongs to.'",
+      "illustration_brief": "[NAME] holding [LOST_ITEM], looking thoughtful. Clear view of the lost item.",
+      "emotional_tone": "responsibility, decision",
+      "image_slot": "{{PAGE_3_IMAGE}}"
+    },
+    {
+      "page": 7,
+      "scene_number": 4,
+      "outline": "[NAME] asks [FRIEND]. 'Is this yours?' 'No,' says [FRIEND]. 'But I will help you look.'",
+      "illustration_brief": "[NAME] showing [LOST_ITEM] to [FRIEND]. Both characters visible. [FRIEND] shaking head but smiling helpfully.",
+      "emotional_tone": "friendship, teamwork",
+      "image_slot": "{{PAGE_4_IMAGE}}"
+    },
+    {
+      "page": 8,
+      "scene_number": 5,
+      "outline": "[NAME] and [FRIEND] go to [PLACE_1] to look. They ask [PERSON_1]. 'Not mine,' says [PERSON_1].",
+      "illustration_brief": "[NAME] and [FRIEND] at a new location (e.g., a shop, a bench, a gate). Talking to another character.",
+      "emotional_tone": "persistence, searching",
+      "image_slot": "{{PAGE_5_IMAGE}}"
+    },
+    {
+      "page": 9,
+      "scene_number": 6,
+      "outline": "They go to [PLACE_2]. Then [NAME] hears a sound. Someone is looking for something.",
+      "illustration_brief": "[NAME] and [FRIEND] at second location, [NAME] turning head as if hearing something. Hint of another character in the background.",
+      "emotional_tone": "anticipation, turning point",
+      "image_slot": "{{PAGE_6_IMAGE}}"
+    },
+    {
+      "page": 10,
+      "scene_number": 7,
+      "outline": "It is [OWNER]. '[LOST_ITEM]!' says [OWNER]. 'Thank you so much, [NAME]! I have been looking for it all day.'",
+      "illustration_brief": "[OWNER] reunited with [LOST_ITEM], looking delighted. [NAME] handing it over proudly. [FRIEND] in background smiling.",
+      "emotional_tone": "joy, gratitude, resolution",
+      "image_slot": "{{PAGE_7_IMAGE}}"
+    },
+    {
+      "page": 11,
+      "scene_number": 8,
+      "outline": "[NAME] and [FRIEND] walk home. [NAME] feels happy. It is good to help.",
+      "illustration_brief": "[NAME] and [FRIEND] walking together, smiling, warm light. Peaceful, satisfied feeling. Same setting as Scene 1 in background.",
+      "emotional_tone": "satisfaction, warmth, closure",
+      "image_slot": "{{PAGE_8_IMAGE}}"
+    }
+  ],
+  "cover": {
+    "title_template": "[NAME] and the Lost [LOST_ITEM_SHORT]",
+    "illustration_brief": "[NAME] holding [LOST_ITEM] with a kind smile, bright background in level colour. Cheerful, inviting cover illustration."
+  },
+  "comprehension_questions": {
+    "retrieval": {
+      "template": "What did [NAME] find at [LOCATION]?",
+      "slot": "{{QUESTION_1}}"
+    },
+    "inference": {
+      "template": "How do you think [OWNER] felt when [NAME] gave back the [LOST_ITEM]?",
+      "slot": "{{QUESTION_2}}"
+    },
+    "vocabulary": {
+      "template": "What does the word '[VOCAB_WORD]' mean in the story?",
+      "slot": "{{QUESTION_3}}",
+      "vocab_words_by_level": {
+        "level_1": "help",
+        "level_2": "looking",
+        "level_3": "belongs",
+        "level_4": "searching",
+        "level_5": "delighted",
+        "level_6": "responsibility"
+      }
+    },
+    "prediction": {
+      "template": "What do you think [NAME] would do if they found something again?",
+      "slot": "{{QUESTION_4}}"
+    }
+  },
+  "writing_worksheet": {
+    "level_1_2": {
+      "instruction": "Trace and write the letters. Copy the word.",
+      "content_template": "Trace: [TARGET_GRAPHEMES]\nCopy: [SIMPLE_WORD]"
+    },
+    "level_3_4": {
+      "instruction": "Write these words from the story. Write a sentence about [NAME].",
+      "content_template": "[WORD_LIST]\nWrite: _______________________________"
+    },
+    "level_5_6": {
+      "instruction": "Write 2 sentences about what happened in the story. Use the word '[VOCAB_WORD]' in a sentence.",
+      "content_template": "1. ________________________________\n2. ________________________________\nUse '[VOCAB_WORD]': ________________________________"
+    }
+  },
+  "grown_ups_guide": {
+    "template": "This book focuses on [LEVEL_FOCUS]. Your child is learning to read words with [GRAPHEME_DESCRIPTION]. Encourage them to sound out the green words carefully. Help them with the red (tricky) words - these are words they need to learn by sight. Praise every attempt!\n\nTip: Point to each word as you read together. Let your child lead when they're ready."
+  },
+  "interest_mappings": {
+    "dinosaurs": {
+      "LOST_ITEM": "toy dinosaur",
+      "LOST_ITEM_SHORT": "Dinosaur",
+      "flavour_detail": "The dinosaur had a long tail and big teeth."
+    },
+    "space": {
+      "LOST_ITEM": "shiny rocket toy",
+      "LOST_ITEM_SHORT": "Rocket",
+      "flavour_detail": "The rocket had stars on the side."
+    },
+    "unicorns": {
+      "LOST_ITEM": "soft unicorn toy",
+      "LOST_ITEM_SHORT": "Unicorn",
+      "flavour_detail": "The unicorn was pink with a silver horn."
+    },
+    "football": {
+      "LOST_ITEM": "red football boot",
+      "LOST_ITEM_SHORT": "Football Boot",
+      "flavour_detail": "The boot was red with white stripes."
+    },
+    "animals": {
+      "LOST_ITEM": "small stuffed rabbit",
+      "LOST_ITEM_SHORT": "Rabbit",
+      "flavour_detail": "The rabbit had long floppy ears."
+    },
+    "baking": {
+      "LOST_ITEM": "little baking book",
+      "LOST_ITEM_SHORT": "Baking Book",
+      "flavour_detail": "The book had a cake on the front."
+    },
+    "nature": {
+      "LOST_ITEM": "bug jar with a lid",
+      "LOST_ITEM_SHORT": "Bug Jar",
+      "flavour_detail": "The jar had holes in the lid for air."
+    },
+    "vehicles": {
+      "LOST_ITEM": "blue toy car",
+      "LOST_ITEM_SHORT": "Toy Car",
+      "flavour_detail": "The car had four black wheels."
+    },
+    "music": {
+      "LOST_ITEM": "small drum",
+      "LOST_ITEM_SHORT": "Drum",
+      "flavour_detail": "The drum had a red top and a stick."
+    },
+    "art": {
+      "LOST_ITEM": "set of crayons",
+      "LOST_ITEM_SHORT": "Crayons",
+      "flavour_detail": "The crayons were all the colours of the rainbow."
+    }
+  },
+  "location_variations": {
+    "park": {
+      "PLACE_1": "the big tree",
+      "PLACE_2": "the pond",
+      "PERSON_1": "a child on a bench"
+    },
+    "school": {
+      "PLACE_1": "the classroom",
+      "PLACE_2": "the playground",
+      "PERSON_1": "a child by the door"
+    },
+    "street": {
+      "PLACE_1": "the corner shop",
+      "PLACE_2": "the bus stop",
+      "PERSON_1": "a person walking past"
+    },
+    "garden": {
+      "PLACE_1": "the shed",
+      "PLACE_2": "the gate",
+      "PERSON_1": "a child next door"
+    },
+    "beach": {
+      "PLACE_1": "the rock pools",
+      "PLACE_2": "the sand dunes",
+      "PERSON_1": "a child making sandcastles"
+    },
+    "market": {
+      "PLACE_1": "the fruit stall",
+      "PLACE_2": "the flower stall",
+      "PERSON_1": "a person with a basket"
+    }
+  },
+  "content_guardrails": {
+    "no_family_members": true,
+    "focus_on_child_and_friend": true,
+    "adults_unnamed_and_brief": true,
+    "islamic_values_aligned": true,
+    "no_violence_or_loss": true,
+    "british_english": true
+  }
+}

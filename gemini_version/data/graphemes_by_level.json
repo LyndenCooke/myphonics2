@@ -1,0 +1,58 @@
+{
+  "level_1": {
+    "name": "First Sounds",
+    "maps_to": "Letters and Sounds Phase 2",
+    "graphemes": ["s", "a", "t", "p", "i", "n", "m", "d", "g", "o", "c", "k", "ck", "e", "u", "r", "h", "b", "f", "ff", "l", "ll", "ss"],
+    "word_structure": "CVC",
+    "sentences_per_page": "1-2",
+    "words_per_sentence": "3-5",
+    "colour_code": "#E74C3C"
+  },
+  "level_2": {
+    "name": "New Sounds",
+    "maps_to": "Letters and Sounds Phase 3 (early)",
+    "new_graphemes": ["j", "v", "w", "x", "y", "z", "zz", "qu", "ch", "sh", "th", "ng", "nk"],
+    "cumulative_graphemes": ["s", "a", "t", "p", "i", "n", "m", "d", "g", "o", "c", "k", "ck", "e", "u", "r", "h", "b", "f", "ff", "l", "ll", "ss", "j", "v", "w", "x", "y", "z", "zz", "qu", "ch", "sh", "th", "ng", "nk"],
+    "word_structure": "CVC + consonant digraphs",
+    "sentences_per_page": "1-2",
+    "words_per_sentence": "4-6",
+    "colour_code": "#F39C12"
+  },
+  "level_3": {
+    "name": "Longer Sounds",
+    "maps_to": "Letters and Sounds Phase 3 (late)",
+    "new_graphemes": ["ai", "ee", "igh", "oa", "oo", "ar", "or", "ur", "ow", "oi", "ear", "air", "ure", "er"],
+    "word_structure": "CCVC, CVCC, vowel digraphs",
+    "sentences_per_page": "2-3",
+    "words_per_sentence": "5-8",
+    "colour_code": "#2ECC71"
+  },
+  "level_4": {
+    "name": "Blending",
+    "maps_to": "Letters and Sounds Phase 4",
+    "new_graphemes": [],
+    "note": "No new graphemes — focuses on adjacent consonants (clusters)",
+    "word_structure": "CCVC, CVCC, CCVCC, CCCVC",
+    "sentences_per_page": "3-4",
+    "words_per_sentence": "6-10",
+    "colour_code": "#3498DB"
+  },
+  "level_5": {
+    "name": "Split Sounds",
+    "maps_to": "Letters and Sounds Phase 5",
+    "new_graphemes": ["ay", "ou", "ie", "ea", "oy", "ir", "ue", "aw", "wh", "ph", "ew", "oe", "au", "a-e", "e-e", "i-e", "o-e", "u-e"],
+    "word_structure": "Multi-syllable words introduced",
+    "sentences_per_page": "4-5",
+    "words_per_sentence": "8-12",
+    "colour_code": "#9B59B6"
+  },
+  "level_6": {
+    "name": "Reading to Learn",
+    "maps_to": "Letters and Sounds Phase 5c / Phase 6",
+    "new_graphemes": ["-tion", "-sion", "-ous", "-ly", "-ment", "-ness", "-ful", "-less", "-ed", "-ing", "-er", "-est", "un-", "re-", "pre-", "dis-"],
+    "word_structure": "Complex multi-syllable words, suffixes, prefixes",
+    "sentences_per_page": "5-6",
+    "words_per_sentence": "10-15",
+    "colour_code": "#1ABC9C"
+  }
+}

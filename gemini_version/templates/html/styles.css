@@ -1,0 +1,391 @@
+/* 
+  Print-Book Design CSS
+  Ref: skills/print-book-design/SKILL.md
+  - Safe for A5 Booklets (printed folded A4 landscape)
+  - No dark backgrounds, no soft UI shadows (safe for print)
+  - Serif body text, Sans-serif headers
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Bitter:wght@400;600;700&family=DM+Sans:wght@500;700&display=swap');
+
+:root {
+  /* Level Colour is injected dynamically via inline-style logic on the containers that need it. 
+     Fallback here is basic grey if none provided. */
+  --level-colour: #E84B8A;
+  /* Default: Level 1 Pink */
+
+  --font-body: 'Bitter', serif;
+  /* Easy reading serif for children, has good 'a' shape */
+  --font-heading: 'DM Sans', sans-serif;
+  --font-mono: 'Courier New', monospace;
+  /* For grapheme charts */
+
+  --text-primary: #1A1A1A;
+  --text-secondary: #4B5563;
+  --bg-page: #FFFFFF;
+  --bg-offwhite: #FAFAFA;
+}
+
+/* Base Reset for Print */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--text-primary);
+  background: #f0f0f0;
+  /* Outer canvas, ignored in print */
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-heading);
+}
+
+/* A5 Page Container */
+.page {
+  width: 148mm;
+  height: 210mm;
+  background: var(--bg-page);
+  position: relative;
+  overflow: hidden;
+  margin: 20px auto;
+  /* Centered in browser preview */
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  /* Screen only */
+  padding: 15mm;
+}
+
+/* Specific inner margin adjustments (optional via assembly script depending on recto/verso sides) */
+
+/* =========================================
+   1. FRONT COVER
+   ========================================= */
+.cover-page {
+  /* Requires inline style override: background-color: {{LEVEL_COLOUR}} */
+  background-color: var(--level-colour);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 15mm 10mm;
+  text-align: center;
+  height: 100%;
+}
+
+.level-badge {
+  background: rgba(0, 0, 0, 0.15);
+  padding: 6px 16px;
+  border-radius: 4px;
+  /* No pill shapes/ui elements, crisp book design */
+  font-family: var(--font-heading);
+  font-size: 14pt;
+  font-weight: 700;
+  margin-bottom: 5mm;
+  letter-spacing: 0.5px;
+}
+
+.sounds-row {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  font-size: 16pt;
+  letter-spacing: 4px;
+  margin-bottom: 8mm;
+}
+
+.cover-illustration {
+  width: 100%;
+  max-width: 110mm;
+  height: 100mm;
+  object-fit: contain;
+  margin-bottom: auto;
+  /* Assumes transparent or pure white bg. White bg needs multiply in print or pre-processing */
+  mix-blend-mode: multiply;
+}
+
+.book-title {
+  font-size: 28pt;
+  line-height: 1.1;
+  margin-bottom: 5mm;
+  text-shadow: none;
+  /* No print shadows */
+}
+
+.subtitle {
+  font-family: var(--font-heading);
+  font-size: 14pt;
+  opacity: 0.95;
+}
+
+/* =========================================
+   2. GUIDE FOR GROWN-UPS 
+   ========================================= */
+.guide-page {
+  background: var(--bg-page);
+}
+
+.guide-page h2 {
+  color: var(--level-colour);
+  font-size: 20pt;
+  text-align: center;
+  margin-bottom: 12mm;
+}
+
+.guide-section {
+  margin-bottom: 10mm;
+}
+
+.guide-section h3 {
+  font-size: 14pt;
+  color: var(--text-primary);
+  margin-bottom: 4mm;
+}
+
+.guide-section ul {
+  padding-left: 6mm;
+  font-size: 12pt;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.guide-section li {
+  margin-bottom: 3mm;
+}
+
+/* =========================================
+   3. PHONICS CHART
+   ========================================= */
+.phonics-page h2 {
+  color: var(--level-colour);
+  font-size: 20pt;
+  text-align: center;
+  margin-bottom: 4mm;
+}
+
+.phonics-page p,
+.words-page p {
+  text-align: center;
+  font-family: var(--font-heading);
+  color: var(--text-secondary);
+  font-size: 12pt;
+  margin-bottom: 10mm;
+}
+
+.grapheme-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 3mm;
+}
+
+.grapheme-cell {
+  background: #F3F4F6;
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: 16pt;
+  font-weight: bold;
+  text-align: center;
+  padding: 8mm 0;
+  border: 1pt solid #E5E7EB;
+}
+
+.grapheme-cell.focus {
+  background: var(--level-colour);
+  color: white;
+  border-color: var(--level-colour);
+}
+
+/* =========================================
+   4. STORY PAGES
+   ========================================= */
+.story-page {
+  display: flex;
+  flex-direction: column;
+  padding: 10mm;
+}
+
+.story-illustration {
+  width: 100%;
+  height: 55%;
+  /* Top 60% visually including margins */
+  object-fit: contain;
+  margin-bottom: 8mm;
+  mix-blend-mode: multiply;
+}
+
+.story-text {
+  font-size: 22pt;
+  /* Large font for easy reading */
+  line-height: 1.6;
+  color: var(--text-primary);
+  margin-top: auto;
+  margin-bottom: 10mm;
+}
+
+.page-number {
+  position: absolute;
+  bottom: 8mm;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-family: var(--font-heading);
+  font-size: 10pt;
+  color: #9CA3AF;
+}
+
+/* =========================================
+   5. QUESTIONS PAGE
+   ========================================= */
+.questions-page h2 {
+  color: var(--level-colour);
+  font-size: 20pt;
+  text-align: center;
+  margin-bottom: 15mm;
+}
+
+.question {
+  margin-bottom: 10mm;
+  padding-left: 5mm;
+  border-left: 2pt solid var(--level-colour);
+}
+
+.question-label {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 10pt;
+  color: var(--level-colour);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 2mm;
+}
+
+.question p {
+  font-size: 14pt;
+  line-height: 1.5;
+}
+
+/* =========================================
+   6. WORDS PAGES (GREEN / RED)
+   ========================================= */
+.words-page h2 {
+  color: var(--level-colour);
+  font-size: 20pt;
+  text-align: center;
+  margin-bottom: 10mm;
+}
+
+.words-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8mm;
+}
+
+.word-item {
+  font-size: 16pt;
+  letter-spacing: 1px;
+}
+
+.red-words-page .word-item {
+  color: #DC2626;
+  /* Deep Red for tricky words */
+  font-weight: bold;
+}
+
+/* =========================================
+   7. WRITING PRACTICE
+   ========================================= */
+.writing-page h2 {
+  color: var(--level-colour);
+  font-size: 20pt;
+  text-align: center;
+  margin-bottom: 6mm;
+}
+
+.writing-instruction {
+  text-align: center;
+  font-family: var(--font-heading);
+  color: var(--text-secondary);
+  font-size: 12pt;
+  margin-bottom: 12mm;
+}
+
+.practice-line {
+  display: flex;
+  align-items: flex-end;
+  margin-bottom: 15mm;
+}
+
+.practice-label {
+  font-size: 24pt;
+  color: var(--level-colour);
+  font-weight: bold;
+  margin-right: 8mm;
+  width: 15mm;
+}
+
+.practice-dashes {
+  flex: 1;
+  border-bottom: 2pt dashed #D1D5DB;
+  height: 20pt;
+}
+
+/* =========================================
+   8. BACK COVER
+   ========================================= */
+.back-cover {
+  background: var(--bg-offwhite);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.tricky-words-summary {
+  margin-bottom: 25mm;
+  width: 80%;
+}
+
+.tricky-words-summary h3 {
+  font-size: 14pt;
+  color: var(--text-secondary);
+  margin-bottom: 6mm;
+}
+
+.tricky-words-summary p {
+  font-size: 14pt;
+  line-height: 2;
+  word-spacing: 4mm;
+}
+
+.brand-section h1 {
+  font-size: 24pt;
+  margin-bottom: 2mm;
+  color: var(--text-primary);
+}
+
+.brand-section p {
+  font-family: var(--font-heading);
+  font-size: 12pt;
+  color: var(--text-secondary);
+}
+
+/* =========================================
+   PRINT SPECIFICS (WEASYPRINT / OVERRIDES)
+   ========================================= */
+@media print {
+  body {
+    background: white;
+  }
+
+  .page {
+    box-shadow: none;
+    margin: 0;
+  }
+}

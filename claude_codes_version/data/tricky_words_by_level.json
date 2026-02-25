@@ -1,0 +1,26 @@
+{
+  "level_1": {
+    "new_tricky_words": ["the", "to", "I", "no", "go", "into"],
+    "cumulative": ["the", "to", "I", "no", "go", "into"]
+  },
+  "level_2": {
+    "new_tricky_words": ["he", "she", "we", "me", "be", "was", "my", "you", "her", "they", "all", "are"],
+    "cumulative": ["the", "to", "I", "no", "go", "into", "he", "she", "we", "me", "be", "was", "my", "you", "her", "they", "all", "are"]
+  },
+  "level_3": {
+    "new_tricky_words": ["said", "so", "have", "like", "some", "come", "were", "there", "little", "one", "do", "when", "out", "what"],
+    "cumulative": ["the", "to", "I", "no", "go", "into", "he", "she", "we", "me", "be", "was", "my", "you", "her", "they", "all", "are", "said", "so", "have", "like", "some", "come", "were", "there", "little", "one", "do", "when", "out", "what"]
+  },
+  "level_4": {
+    "new_tricky_words": ["oh", "their", "people", "Mr", "Mrs", "looked", "called", "asked", "could"],
+    "cumulative": ["the", "to", "I", "no", "go", "into", "he", "she", "we", "me", "be", "was", "my", "you", "her", "they", "all", "are", "said", "so", "have", "like", "some", "come", "were", "there", "little", "one", "do", "when", "out", "what", "oh", "their", "people", "Mr", "Mrs", "looked", "called", "asked", "could"]
+  },
+  "level_5": {
+    "new_tricky_words": ["water", "where", "who", "again", "thought", "through", "work", "mouse", "many", "laughed", "because", "different", "any", "eyes", "friends", "once", "please"],
+    "cumulative": ["the", "to", "I", "no", "go", "into", "he", "she", "we", "me", "be", "was", "my", "you", "her", "they", "all", "are", "said", "so", "have", "like", "some", "come", "were", "there", "little", "one", "do", "when", "out", "what", "oh", "their", "people", "Mr", "Mrs", "looked", "called", "asked", "could", "water", "where", "who", "again", "thought", "through", "work", "mouse", "many", "laughed", "because", "different", "any", "eyes", "friends", "once", "please"]
+  },
+  "level_6": {
+    "new_tricky_words": ["eight", "beautiful", "children", "important", "interesting", "animals", "everybody", "special", "favourite"],
+    "cumulative": ["the", "to", "I", "no", "go", "into", "he", "she", "we", "me", "be", "was", "my", "you", "her", "they", "all", "are", "said", "so", "have", "like", "some", "come", "were", "there", "little", "one", "do", "when", "out", "what", "oh", "their", "people", "Mr", "Mrs", "looked", "called", "asked", "could", "water", "where", "who", "again", "thought", "through", "work", "mouse", "many", "laughed", "because", "different", "any", "eyes", "friends", "once", "please", "eight", "beautiful", "children", "important", "interesting", "animals", "everybody", "special", "favourite"]
+  }
+}

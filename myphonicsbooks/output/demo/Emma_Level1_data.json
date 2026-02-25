@@ -1,0 +1,202 @@
+{
+  "title": "Emma and the Lost Toy Dinosaur",
+  "child_name": "Emma",
+  "level": 1,
+  "pages": [
+    {
+      "page_number": 1,
+      "type": "cover",
+      "title": "Emma and the Lost Toy Dinosaur",
+      "child_name": "Emma",
+      "level": 1,
+      "level_name": "Pink",
+      "graphemes": "a  t  s  p",
+      "illustration": "output\\images\\cover_Emma.png"
+    },
+    {
+      "page_number": 2,
+      "type": "guidance",
+      "guidance": {
+        "before_reading": [
+          "Look at the cover together. Ask: 'What do you think this story is about?'",
+          "Point to the title and read it together.",
+          "Look at the Phonics Chart on page 2 - practise saying each sound clearly."
+        ],
+        "during_reading": [
+          "Point to each word as your child reads.",
+          "Wait 5 seconds before helping with a tricky word.",
+          "If stuck, say: 'Look at the sounds. What sound does this part make?'",
+          "Praise effort: 'Great sounding out!' not just 'Good reading.'",
+          "For Level 1-2: Help blend CVC words slowly: 'c-a-t... cat!'"
+        ],
+        "if_stuck": [
+          "If your child misreads a word, wait until the end of the sentence.",
+          "Then say: 'Let's look at this word again. What sounds can you see?'",
+          "Never say 'No, that's wrong.' Instead: 'Good try! Let's check that word.'"
+        ],
+        "after_reading": [
+          "Ask: 'What was your favourite part?'",
+          "Discuss the questions on the Questions page together.",
+          "Re-read the story to build fluency - it should sound smoother each time!",
+          "Practise the letter formation on the worksheet together."
+        ]
+      }
+    },
+    {
+      "page_number": 3,
+      "type": "phonics",
+      "instruction": "Practise saying the sounds. The circled sounds are in this story.",
+      "sounds": [
+        "s",
+        "a",
+        "t",
+        "p",
+        "i",
+        "n",
+        "m",
+        "d",
+        "g",
+        "o",
+        "c",
+        "k",
+        "ck",
+        "e",
+        "u",
+        "r",
+        "h",
+        "b",
+        "f",
+        "ff",
+        "l",
+        "ll",
+        "ss"
+      ],
+      "focus_sounds": [
+        "a",
+        "t",
+        "s",
+        "p",
+        "i",
+        "n"
+      ]
+    },
+    {
+      "page_number": 4,
+      "type": "story",
+      "text": "Emma was at the park. It was a hot day.",
+      "illustration": "output\\images\\demo_Emma_1_page4.png"
+    },
+    {
+      "page_number": 5,
+      "type": "story",
+      "text": "Emma sat on a log. Then Emma got up. Emma ran and ran.",
+      "illustration": "output\\images\\demo_Emma_1_page5.png"
+    },
+    {
+      "page_number": 6,
+      "type": "story",
+      "text": "Emma did stop. 'What is that?' said Emma.",
+      "illustration": "output\\images\\demo_Emma_1_page6.png"
+    },
+    {
+      "page_number": 7,
+      "type": "story",
+      "text": "It was a toy dinosaur! Emma got it. 'This is not my toy,' said Emma.",
+      "illustration": "output\\images\\demo_Emma_1_page7.png"
+    },
+    {
+      "page_number": 8,
+      "type": "story",
+      "text": "'I must find who it is for.' Emma ran to Tom. 'Is this toy for you?' said Emma.",
+      "illustration": "output\\images\\demo_Emma_1_page8.png"
+    },
+    {
+      "page_number": 9,
+      "type": "story",
+      "text": "'No,' said Tom. 'But I can help you look.'",
+      "illustration": "output\\images\\demo_Emma_1_page9.png"
+    },
+    {
+      "page_number": 10,
+      "type": "story",
+      "text": "Emma and Tom ran on. Then Emma did hear a sound. A boy was sad.",
+      "illustration": "output\\images\\demo_Emma_1_page10.png"
+    },
+    {
+      "page_number": 11,
+      "type": "story",
+      "text": "It was Ben! 'My dinosaur!' said Ben. 'Thank you, Emma!'",
+      "illustration": "output\\images\\demo_Emma_1_page11.png"
+    },
+    {
+      "page_number": 12,
+      "type": "story",
+      "text": "Emma was happy. It is good to help.",
+      "illustration": "output\\images\\demo_Emma_1_page12.png"
+    },
+    {
+      "page_number": 12,
+      "type": "prediction",
+      "prompt": "What do you think will happen to Emma?",
+      "hint": "Let's find out on the next page!"
+    },
+    {
+      "page_number": 13,
+      "type": "questions",
+      "questions": [
+        {
+          "type": "retrieval",
+          "question": "What did Emma find at the park?"
+        },
+        {
+          "type": "inference",
+          "question": "How do you think Ben felt when Emma gave back the toy dinosaur?"
+        },
+        {
+          "type": "vocabulary",
+          "question": "What does 'help' mean in this story?"
+        },
+        {
+          "type": "prediction",
+          "question": "What would Emma do if they found something again?"
+        }
+      ]
+    },
+    {
+      "page_number": 14,
+      "type": "worksheet",
+      "instruction": "Trace the sounds, then write them yourself:",
+      "graphemes": [
+        "a",
+        "t",
+        "s",
+        "p"
+      ]
+    },
+    {
+      "page_number": 15,
+      "type": "extension",
+      "graphemes": [
+        "a",
+        "t",
+        "s",
+        "p"
+      ]
+    },
+    {
+      "page_number": 16,
+      "type": "back_cover",
+      "tricky_words": [
+        "the",
+        "was",
+        "I",
+        "to",
+        "said",
+        "you",
+        "no",
+        "my"
+      ],
+      "tagline": "Personalised phonics books for your child"
+    }
+  ]
+}

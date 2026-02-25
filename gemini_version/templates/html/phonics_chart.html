@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        :root {
+            --level-colour: {
+                    {
+                    LEVEL_COLOUR
+                }
+            }
+
+            ;
+        }
+    </style>
+    <link rel="stylesheet" href="styles.css">
+    <title>Phonics Chart</title>
+</head>
+
+<body>
+    <div class="page phonics-page">
+        <h2>Phonics Chart</h2>
+        <p>Practise saying the sounds. Coloured blocks are inside this story!</p>
+
+        <div class="grapheme-grid">
+            <!-- The assembly script will inject the cells here. 
+           E.g. <div class="grapheme-cell focus" style="background: {{LEVEL_COLOUR}}; border-color: {{LEVEL_COLOUR}};">s</div> 
+                <div class="grapheme-cell">a</div> -->
+            {{GRAPHEME_CELLS}}
+        </div>
+    </div>
+</body>
+
+</html>

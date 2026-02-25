@@ -1,0 +1,32 @@
+# Environment
+.env
+.env.local
+
+# Database
+db/
+
+# Temporary files
+.tmp/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# Node (frontend)
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated PDFs (large files)
+*.pdf
+!tests/fixtures/*.pdf

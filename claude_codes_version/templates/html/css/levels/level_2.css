@@ -1,0 +1,22 @@
+/* Level 2: Amber Orange - New Sounds */
+:root {
+    --level-colour: #F59E0B;
+    --level-colour-light: #FEF3C7;
+}
+
+.book {
+    --level-colour: #F59E0B;
+    --level-colour-light: #FEF3C7;
+}
+
+/* Level 2 uses larger text */
+.story-page .text-area p {
+    font-size: 22pt;
+    line-height: 1.8;
+}
+
+/* Simple worksheet for tracing */
+.worksheet-content .trace-letters {
+    font-size: 48pt;
+    letter-spacing: 15mm;
+}

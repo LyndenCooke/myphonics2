@@ -1,0 +1,40 @@
+[0m[0m
+[0m[4mC:\Users\ASUS\myphonicsbooks\myphonicsbooks\frontend\src\App.jsx[24m[0m
+[0m  [2m2:40[22m  [31merror[39m  'useNavigate' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  [2mno-unused-vars[22m[0m
+[0m  [2m3:10[22m  [31merror[39m  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u       [2mno-unused-vars[22m[0m
+[0m[0m
+[0m[4mC:\Users\ASUS\myphonicsbooks\myphonicsbooks\frontend\src\components\BookForm.jsx[24m[0m
+[0m  [2m2:10[22m  [31merror[39m  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  [2mno-unused-vars[22m[0m
+[0m[0m
+[0m[4mC:\Users\ASUS\myphonicsbooks\myphonicsbooks\frontend\src\components\BookPreview.jsx[24m[0m
+[0m  [2m2:10[22m  [31merror[39m  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  [2mno-unused-vars[22m[0m
+[0m[0m
+[0m[4mC:\Users\ASUS\myphonicsbooks\myphonicsbooks\frontend\src\components\DownloadPage.jsx[24m[0m
+[0m  [2m2:10[22m  [31merror[39m  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  [2mno-unused-vars[22m[0m
+[0m[0m
+[0m[4mC:\Users\ASUS\myphonicsbooks\myphonicsbooks\frontend\src\components\LevelSelector.jsx[24m[0m
+[0m  [2m2:10[22m  [31merror[39m  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  [2mno-unused-vars[22m[0m
+[0m[0m
+[0m[4mC:\Users\ASUS\myphonicsbooks\myphonicsbooks\frontend\src\components\PricingCards.jsx[24m[0m
+[0m   [2m2:10[22m  [31merror[39m  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u                                                                                                                                                                                                                                                                                                                                                                                   [2mno-unused-vars[22m[0m
+[0m  [2m41:13[22m  [31merror[39m  Error: This value cannot be modified[0m
+[0m[0m
+[0mModifying a variable defined outside a component or hook is not allowed. Consider using an effect.[0m
+[0m[0m
+[0m  39 |         try {[0m
+[0m  40 |             const { url } = await createCheckoutSession(planId, data);[0m
+[0m> 41 |             window.location.href = url;[0m
+[0m     |             ^^^^^^^^^^^^^^^ value cannot be modified[0m
+[0m  42 |         } catch (e) {[0m
+[0m  43 |             console.error(e);[0m
+[0m  44 |             setLoading(null);  [2mreact-hooks/immutability[22m[0m
+[0m[0m
+[0m[4mC:\Users\ASUS\myphonicsbooks\myphonicsbooks\frontend\src\components\StoryPicker.jsx[24m[0m
+[0m  [2m2:10[22m  [31merror[39m  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  [2mno-unused-vars[22m[0m
+[0m[0m
+[0m[4mC:\Users\ASUS\myphonicsbooks\myphonicsbooks\frontend\src\utils\api.js[24m[0m
+[0m  [2m15:45[22m  [31merror[39m  'purchaseType' is defined but never used  [2mno-unused-vars[22m[0m
+[0m  [2m15:59[22m  [31merror[39m  'bookData' is defined but never used      [2mno-unused-vars[22m[0m
+[0m[0m
+[0m[31m[1m✖ 11 problems (11 errors, 0 warnings)[22m[39m[0m
+[0m[31m[1m[22m[39m[0m

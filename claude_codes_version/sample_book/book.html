@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sam and the Lost Dinosaur - MyPhonicsBooks</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@400;600;700&family=DM+Sans:wght@500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --level-colour: #22C55E;
+            --font-body: 'Bitter', Georgia, serif;
+            --font-heading: 'DM Sans', Arial, sans-serif;
+            --font-mono: 'Courier New', monospace;
+            --text-primary: #1A1A1A;
+            --text-secondary: #4B5563;
+            --bg-page: #FFFFFF;
+            --bg-offwhite: #FAFAFA;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--text-primary);
+            background: #e0e0e0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: var(--font-heading);
+        }
+
+        /* A5 Page - 148mm x 210mm */
+        .page {
+            width: 148mm;
+            height: 210mm;
+            background: var(--bg-page);
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+            padding: 12mm;
+        }
+
+        /* ===== COVER PAGE ===== */
+        .cover-page {
+            background-color: var(--level-colour);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 12mm 10mm;
+            text-align: center;
+        }
+
+        .level-badge {
+            background: rgba(0,0,0,0.15);
+            padding: 4px 14px;
+            border-radius: 4px;
+            font-family: var(--font-heading);
+            font-size: 12pt;
+            font-weight: 700;
+            margin-bottom: 4mm;
+        }
+
+        .sounds-row {
+            font-family: var(--font-mono);
+            font-weight: 600;
+            font-size: 14pt;
+            letter-spacing: 3px;
+            margin-bottom: 6mm;
+        }
+
+        .cover-illustration {
+            width: 100%;
+            max-width: 100mm;
+            height: 85mm;
+            object-fit: contain;
+            margin-bottom: 6mm;
+            border-radius: 4px;
+        }
+
+        .book-title {
+            font-size: 22pt;
+            line-height: 1.2;
+            margin-bottom: 4mm;
+        }
+
+        .subtitle {
+            font-family: var(--font-heading);
+            font-size: 12pt;
+            opacity: 0.95;
+        }
+
+        /* ===== GUIDE PAGE ===== */
+        .guide-page h2 {
+            color: var(--level-colour);
+            font-size: 18pt;
+            text-align: center;
+            margin-bottom: 8mm;
+        }
+
+        .guide-section {
+            margin-bottom: 8mm;
+        }
+
+        .guide-section h3 {
+            font-size: 12pt;
+            color: var(--text-primary);
+            margin-bottom: 3mm;
+        }
+
+        .guide-section ul {
+            padding-left: 5mm;
+            font-size: 11pt;
+            line-height: 1.5;
+            color: var(--text-secondary);
+        }
+
+        .guide-section li {
+            margin-bottom: 2mm;
+        }
+
+        /* ===== PHONICS CHART ===== */
+        .phonics-page h2 {
+            color: var(--level-colour);
+            font-size: 18pt;
+            text-align: center;
+            margin-bottom: 3mm;
+        }
+
+        .phonics-page .subtitle {
+            text-align: center;
+            font-family: var(--font-heading);
+            color: var(--text-secondary);
+            font-size: 11pt;
+            margin-bottom: 8mm;
+        }
+
+        .grapheme-grid {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            gap: 2mm;
+        }
+
+        .grapheme-cell {
+            background: #F3F4F6;
+            color: var(--text-primary);
+            font-family: var(--font-mono);
+            font-size: 14pt;
+            font-weight: bold;
+            text-align: center;
+            padding: 4mm 0;
+            border: 1px solid #E5E7EB;
+        }
+
+        .grapheme-cell.focus {
+            background: var(--level-colour);
+            color: white;
+            border-color: var(--level-colour);
+        }
+
+        /* ===== STORY PAGES ===== */
+        .story-page {
+            display: flex;
+            flex-direction: column;
+            padding: 8mm;
+        }
+
+        .story-illustration {
+            width: 100%;
+            height: 110mm;
+            object-fit: contain;
+            margin-bottom: 6mm;
+            border-radius: 4px;
+        }
+
+        .story-text {
+            font-size: 16pt;
+            line-height: 1.5;
+            color: var(--text-primary);
+            flex: 1;
+        }
+
+        .page-number {
+            position: absolute;
+            bottom: 6mm;
+            left: 0;
+            right: 0;
+            text-align: center;
+            font-family: var(--font-heading);
+            font-size: 10pt;
+            color: #9CA3AF;
+        }
+
+        /* ===== WORDS PAGES ===== */
+        .words-page h2 {
+            color: var(--level-colour);
+            font-size: 18pt;
+            text-align: center;
+            margin-bottom: 3mm;
+        }
+
+        .words-page .subtitle {
+            text-align: center;
+            font-family: var(--font-heading);
+            color: var(--text-secondary);
+            font-size: 11pt;
+            margin-bottom: 10mm;
+        }
+
+        .words-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 4mm 8mm;
+        }
+
+        .word-item {
+            font-size: 14pt;
+            padding: 2mm 4mm;
+            background: #DCFCE7;
+            border-radius: 3px;
+        }
+
+        .red-words-page .word-item {
+            background: #FEE2E2;
+            color: #DC2626;
+            font-weight: bold;
+        }
+
+        /* ===== QUESTIONS PAGE ===== */
+        .questions-page h2 {
+            color: var(--level-colour);
+            font-size: 18pt;
+            text-align: center;
+            margin-bottom: 10mm;
+        }
+
+        .question {
+            margin-bottom: 10mm;
+            padding-left: 4mm;
+            border-left: 2px solid var(--level-colour);
+        }
+
+        .question-label {
+            display: block;
+            font-family: var(--font-heading);
+            font-size: 9pt;
+            color: var(--level-colour);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 2mm;
+        }
+
+        .question p {
+            font-size: 12pt;
+            line-height: 1.4;
+        }
+
+        /* ===== WRITING PAGE ===== */
+        .writing-page h2 {
+            color: var(--level-colour);
+            font-size: 18pt;
+            text-align: center;
+            margin-bottom: 4mm;
+        }
+
+        .writing-instruction {
+            text-align: center;
+            font-family: var(--font-heading);
+            color: var(--text-secondary);
+            font-size: 11pt;
+            margin-bottom: 10mm;
+        }
+
+        .practice-line {
+            display: flex;
+            align-items: flex-end;
+            margin-bottom: 12mm;
+        }
+
+        .practice-label {
+            font-size: 18pt;
+            color: var(--level-colour);
+            font-weight: bold;
+            margin-right: 6mm;
+            min-width: 25mm;
+        }
+
+        .practice-dashes {
+            flex: 1;
+            border-bottom: 2px dashed #D1D5DB;
+            height: 16pt;
+        }
+
+        /* ===== BACK COVER ===== */
+        .back-cover {
+            background: var(--bg-offwhite);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .tricky-words-summary {
+            margin-bottom: 20mm;
+            width: 80%;
+        }
+
+        .tricky-words-summary h3 {
+            font-size: 12pt;
+            color: var(--text-secondary);
+            margin-bottom: 4mm;
+        }
+
+        .tricky-words-summary p {
+            font-size: 12pt;
+            line-height: 2;
+            word-spacing: 3mm;
+        }
+
+        .brand-section h1 {
+            font-size: 20pt;
+            margin-bottom: 2mm;
+            color: var(--level-colour);
+        }
+
+        .brand-section p {
+            font-family: var(--font-heading);
+            font-size: 11pt;
+            color: var(--text-secondary);
+        }
+
+        /* Print styles */
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .page {
+                box-shadow: none;
+                margin: 0;
+                page-break-after: always;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Page 1: Cover -->
+    <div class="page cover-page">
+        <div class="level-badge">Level 3</div>
+        <div class="sounds-row">ai ee igh oa oo</div>
+        <img class="cover-illustration" src="images/cover.png" alt="Sam and the Lost Dinosaur">
+        <h1 class="book-title">Sam and the Lost Dinosaur</h1>
+        <p class="subtitle">A story for <strong>Sam</strong></p>
+    </div>
+
+    <!-- Page 2: Guide for Grown-Ups -->
+    <div class="page guide-page">
+        <h2>Guide for Grown-Ups</h2>
+
+        <div class="guide-section">
+            <h3>About This Book</h3>
+            <ul>
+                <li>This is a <strong>Level 3: Longer Sounds</strong> book</li>
+                <li>Your child is learning longer vowel sounds like <strong>ai, ee, igh, oa, oo</strong></li>
+            </ul>
+        </div>
+
+        <div class="guide-section">
+            <h3>Reading Tips</h3>
+            <ul>
+                <li>Point to each word as you read together</li>
+                <li>Let your child sound out the <strong>green words</strong></li>
+                <li>Help them with the <strong>red (tricky) words</strong></li>
+                <li>Praise every attempt!</li>
+            </ul>
+        </div>
+
+        <div class="guide-section">
+            <h3>Word Types</h3>
+            <ul>
+                <li><strong>Green words:</strong> Words your child can sound out</li>
+                <li><strong>Red words:</strong> Tricky words to learn by sight</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Page 3: Phonics Chart -->
+    <div class="page phonics-page">
+        <h2>Sounds in This Book</h2>
+        <p class="subtitle">The highlighted sounds are your focus sounds</p>
+        <div class="grapheme-grid">
+            <div class="grapheme-cell">s</div>
+<div class="grapheme-cell">a</div>
+<div class="grapheme-cell">t</div>
+<div class="grapheme-cell">p</div>
+<div class="grapheme-cell">i</div>
+<div class="grapheme-cell">n</div>
+<div class="grapheme-cell">m</div>
+<div class="grapheme-cell">d</div>
+<div class="grapheme-cell">g</div>
+<div class="grapheme-cell">o</div>
+<div class="grapheme-cell">c</div>
+<div class="grapheme-cell">k</div>
+<div class="grapheme-cell">ck</div>
+<div class="grapheme-cell">e</div>
+<div class="grapheme-cell">u</div>
+<div class="grapheme-cell">r</div>
+<div class="grapheme-cell">h</div>
+<div class="grapheme-cell">b</div>
+<div class="grapheme-cell">f</div>
+<div class="grapheme-cell">l</div>
+<div class="grapheme-cell">j</div>
+<div class="grapheme-cell">v</div>
+<div class="grapheme-cell">w</div>
+<div class="grapheme-cell">x</div>
+<div class="grapheme-cell">y</div>
+<div class="grapheme-cell">z</div>
+<div class="grapheme-cell">ch</div>
+<div class="grapheme-cell">sh</div>
+<div class="grapheme-cell">th</div>
+<div class="grapheme-cell">ng</div>
+<div class="grapheme-cell focus">ai</div>
+<div class="grapheme-cell focus">ee</div>
+<div class="grapheme-cell focus">igh</div>
+<div class="grapheme-cell focus">oa</div>
+<div class="grapheme-cell focus">oo</div>
+
+        </div>
+    </div>
+
+    <!-- Pages 4-11: Story -->
+    
+        <div class="page story-page">
+            <img class="story-illustration" src="images/page_1.png" alt="Scene 1">
+            <p class="story-text">Sam was at the park. It was a bright, sunny day. Sam felt happy.</p>
+            <div class="page-number">4</div>
+        </div>
+        
+        <div class="page story-page">
+            <img class="story-illustration" src="images/page_2.png" alt="Scene 2">
+            <p class="story-text">Sam saw something on the ground. It was a toy dinosaur! Sam picked it up.</p>
+            <div class="page-number">5</div>
+        </div>
+        
+        <div class="page story-page">
+            <img class="story-illustration" src="images/page_3.png" alt="Scene 3">
+            <p class="story-text">Sam looked at the dinosaur. "This is not mine," said Sam. "I need to find who it belongs to."</p>
+            <div class="page-number">6</div>
+        </div>
+        
+        <div class="page story-page">
+            <img class="story-illustration" src="images/page_4.png" alt="Scene 4">
+            <p class="story-text">Sam saw Ali by the tree. "Is this yours?" asked Sam. "No," said Ali. "But I will help you look!"</p>
+            <div class="page-number">7</div>
+        </div>
+        
+        <div class="page story-page">
+            <img class="story-illustration" src="images/page_5.png" alt="Scene 5">
+            <p class="story-text">Sam and Ali went to the pond. They asked a boy on the bench. "Not mine," he said.</p>
+            <div class="page-number">8</div>
+        </div>
+        
+        <div class="page story-page">
+            <img class="story-illustration" src="images/page_6.png" alt="Scene 6">
+            <p class="story-text">Then Sam heard a sound. Someone was looking for something. "My dinosaur!" said a voice.</p>
+            <div class="page-number">9</div>
+        </div>
+        
+        <div class="page story-page">
+            <img class="story-illustration" src="images/page_7.png" alt="Scene 7">
+            <p class="story-text">It was a girl with big brown eyes. "You found it! Thank you so much!" she said with a big smile.</p>
+            <div class="page-number">10</div>
+        </div>
+        
+        <div class="page story-page">
+            <img class="story-illustration" src="images/page_8.png" alt="Scene 8">
+            <p class="story-text">Sam and Ali walked back. Sam felt good inside. It feels nice to help.</p>
+            <div class="page-number">11</div>
+        </div>
+        
+
+    <!-- Page 12: Green Words -->
+    <div class="page words-page">
+        <h2>Green Words</h2>
+        <p class="subtitle">Words you can sound out</p>
+        <div class="words-grid">
+            <span class="word-item">park</span>
+<span class="word-item">bright</span>
+<span class="word-item">sunny</span>
+<span class="word-item">happy</span>
+<span class="word-item">ground</span>
+<span class="word-item">dinosaur</span>
+<span class="word-item">picked</span>
+<span class="word-item">looked</span>
+<span class="word-item">need</span>
+<span class="word-item">find</span>
+<span class="word-item">tree</span>
+<span class="word-item">help</span>
+<span class="word-item">pond</span>
+<span class="word-item">bench</span>
+<span class="word-item">sound</span>
+<span class="word-item">looking</span>
+<span class="word-item">brown</span>
+<span class="word-item">smile</span>
+<span class="word-item">walked</span>
+<span class="word-item">feels</span>
+<span class="word-item">nice</span>
+        </div>
+    </div>
+
+    <!-- Page 13: Red Words -->
+    <div class="page words-page red-words-page">
+        <h2>Red Words</h2>
+        <p class="subtitle">Tricky words to learn</p>
+        <div class="words-grid">
+            <span class="word-item">was</span>
+<span class="word-item">the</span>
+<span class="word-item">said</span>
+<span class="word-item">to</span>
+<span class="word-item">I</span>
+<span class="word-item">you</span>
+<span class="word-item">they</span>
+<span class="word-item">someone</span>
+<span class="word-item">thank</span>
+        </div>
+    </div>
+
+    <!-- Page 14: Questions -->
+    <div class="page questions-page">
+        <h2>Questions to Talk About</h2>
+
+        <div class="question">
+            <span class="question-label">1. Find it in the story</span>
+            <p>What did Sam find on the ground at the park?</p>
+        </div>
+
+        <div class="question">
+            <span class="question-label">2. Think about it</span>
+            <p>How do you think the girl felt when Sam gave back her dinosaur?</p>
+        </div>
+
+        <div class="question">
+            <span class="question-label">3. What does it mean?</span>
+            <p>What does the word 'bright' mean in the story?</p>
+        </div>
+
+        <div class="question">
+            <span class="question-label">4. What do you think?</span>
+            <p>What do you think Sam would do if he found something lost again?</p>
+        </div>
+    </div>
+
+    <!-- Page 15: Writing Practice -->
+    <div class="page writing-page">
+        <h2>Writing Practice</h2>
+        <p class="writing-instruction">Write these words from the story:</p>
+        
+        <div class="practice-line">
+            <span class="practice-label">park</span>
+            <span class="practice-dashes"></span>
+        </div>
+        
+        <div class="practice-line">
+            <span class="practice-label">dinosaur</span>
+            <span class="practice-dashes"></span>
+        </div>
+        
+        <div class="practice-line">
+            <span class="practice-label">sunny</span>
+            <span class="practice-dashes"></span>
+        </div>
+        
+        <div class="practice-line">
+            <span class="practice-label">happy</span>
+            <span class="practice-dashes"></span>
+        </div>
+        
+    </div>
+
+    <!-- Page 16: Back Cover -->
+    <div class="page back-cover">
+        <div class="tricky-words-summary">
+            <h3>Tricky Words in This Book</h3>
+            <p>was &middot; the &middot; said &middot; to &middot; I &middot; you &middot; they &middot; someone &middot; thank</p>
+        </div>
+        <div class="brand-section">
+            <h1>MyPhonicsBooks</h1>
+            <p>Personalised reading books for your child</p>
+        </div>
+    </div>
+
+</body>
+</html>

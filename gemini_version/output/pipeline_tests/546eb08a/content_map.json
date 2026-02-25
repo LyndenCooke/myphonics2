@@ -1,0 +1,105 @@
+{
+  "title": "The Lost Thing",
+  "child_name": "Rizwan",
+  "level": 2,
+  "level_colour": "#F39C12",
+  "level_sounds_str": "New Sounds",
+  "all_level_sounds": [
+    "s",
+    "a",
+    "t",
+    "p",
+    "i",
+    "n",
+    "m",
+    "d",
+    "g",
+    "o",
+    "c",
+    "k",
+    "ck",
+    "e",
+    "u",
+    "r",
+    "h",
+    "b",
+    "f",
+    "ff",
+    "l",
+    "ll",
+    "ss",
+    "j",
+    "v",
+    "w",
+    "x",
+    "y",
+    "z",
+    "zz",
+    "qu",
+    "ch",
+    "sh",
+    "th",
+    "ng",
+    "nk"
+  ],
+  "focus_sounds": [
+    "j",
+    "v",
+    "w",
+    "x",
+    "y",
+    "z",
+    "zz",
+    "qu",
+    "ch",
+    "sh",
+    "th",
+    "ng",
+    "nk"
+  ],
+  "story_text": [
+    "Mock text for page 4 about Rizwan.",
+    "Mock text for page 5 about Rizwan.",
+    "Mock text for page 6 about Rizwan.",
+    "Mock text for page 7 about Rizwan.",
+    "Mock text for page 8 about Rizwan.",
+    "Mock text for page 9 about Rizwan.",
+    "Mock text for page 10 about Rizwan.",
+    "Mock text for page 11 about Rizwan."
+  ],
+  "images": {
+    "cover": "",
+    "story": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  "questions": {
+    "retrieval": "Who?",
+    "inference": "Why?",
+    "vocabulary": "What?",
+    "prediction": "Next?"
+  },
+  "writing_worksheet": {
+    "instruction": "Trace:",
+    "items": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  "decodable_words": [
+    "mock",
+    "text"
+  ],
+  "tricky_words": [
+    "the",
+    "a"
+  ]
+}

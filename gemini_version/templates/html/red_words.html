@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        :root {
+            --level-colour: {
+                    {
+                    LEVEL_COLOUR
+                }
+            }
+
+            ;
+        }
+    </style>
+    <link rel="stylesheet" href="styles.css">
+    <title>Red Words</title>
+</head>
+
+<body>
+    <div class="page words-page red-words-page">
+        <h2>Red Words</h2>
+        <p>
+            These are tricky words. You just have to know them!
+        </p>
+
+        <div class="words-grid">
+            <!-- The assembly script will inject the tricky words here. 
+           E.g. <span class="word-item">the</span> <span class="word-item">said</span> -->
+            {{RED_WORDS_LIST}}
+        </div>
+    </div>
+</body>
+
+</html>

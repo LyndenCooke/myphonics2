@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        :root {
+            --level-colour: {
+                    {
+                    LEVEL_COLOUR
+                }
+            }
+
+            ;
+        }
+    </style>
+    <link rel="stylesheet" href="styles.css">
+    <title>Writing Practice</title>
+</head>
+
+<body>
+    <div class="page writing-page">
+        <h2>Writing Practice</h2>
+
+        <p class="writing-instruction">{{PRACTICE_INSTRUCTION}}</p>
+
+        <!-- The assembly script generates these rows based on level (trace, copy words, or finish sentence) -->
+        {{PRACTICE_ITEMS}}
+
+    </div>
+</body>
+
+</html>

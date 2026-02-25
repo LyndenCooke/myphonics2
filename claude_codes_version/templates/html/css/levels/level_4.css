@@ -1,0 +1,21 @@
+/* Level 4: Sky Blue - Blending */
+:root {
+    --level-colour: #3B82F6;
+    --level-colour-light: #DBEAFE;
+}
+
+.book {
+    --level-colour: #3B82F6;
+    --level-colour-light: #DBEAFE;
+}
+
+/* Level 4 uses medium text */
+.story-page .text-area p {
+    font-size: 18pt;
+    line-height: 1.6;
+}
+
+/* Word and sentence writing worksheet */
+.worksheet-content .word-to-write {
+    font-size: 18pt;
+}

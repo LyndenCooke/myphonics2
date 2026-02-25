@@ -1,0 +1,26 @@
+/* Level 6: Teal - Reading to Learn */
+:root {
+    --level-colour: #14B8A6;
+    --level-colour-light: #CCFBF1;
+}
+
+.book {
+    --level-colour: #14B8A6;
+    --level-colour-light: #CCFBF1;
+}
+
+/* Level 6 uses smaller text for more content */
+.story-page .text-area p {
+    font-size: 16pt;
+    line-height: 1.5;
+}
+
+/* Extended sentence writing worksheet */
+.worksheet-content .sentence-line {
+    font-size: 14pt;
+}
+
+/* Can fit more questions */
+.questions-page .question p {
+    font-size: 14pt;
+}

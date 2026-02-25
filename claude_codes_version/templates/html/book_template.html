@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{BOOK_TITLE}} - MyPhonicsBooks</title>
+    <link rel="stylesheet" href="css/book.css">
+    <link rel="stylesheet" href="css/print.css" media="print">
+    {{LEVEL_CSS}}
+</head>
+<body>
+    <div class="book">
+        <!-- Page 1: Front Cover -->
+        <div class="page cover-page" data-page="1">
+            <div class="level-badge">{{LEVEL_NUMBER}}</div>
+            <div class="cover-illustration">
+                <img src="{{COVER_IMAGE}}" alt="{{BOOK_TITLE}} cover illustration">
+            </div>
+            <h1 class="book-title">{{BOOK_TITLE}}</h1>
+            <p class="personalisation">Personalised for {{CHILD_NAME}}</p>
+            <p class="branding">A MyPhonicsBooks Book</p>
+        </div>
+
+        <!-- Page 2: Guide for Grown-Ups -->
+        <div class="page grown-ups-page" data-page="2">
+            <h2>How to Read This Book</h2>
+            <p class="level-intro">This book is written for <strong>Level {{LEVEL_NUMBER}}: {{LEVEL_NAME}}</strong></p>
+
+            <div class="sounds-section">
+                <h3>Your child is learning these sounds:</h3>
+                <div class="grapheme-list">{{LEVEL_GRAPHEMES}}</div>
+            </div>
+
+            <div class="tips-section">
+                <h3>Reading tips:</h3>
+                <ul>
+                    <li>Point to each word as you read together</li>
+                    <li>Let your child sound out the <span class="green-word">green words</span></li>
+                    <li>Help them with the <span class="red-word">red (tricky) words</span></li>
+                    <li>Praise every attempt!</li>
+                </ul>
+            </div>
+
+            <div class="word-types">
+                <p><span class="green-word">Green words:</span> Words your child can sound out</p>
+                <p><span class="red-word">Red words:</span> Words your child needs to learn by sight</p>
+            </div>
+        </div>
+
+        <!-- Page 3: Phonics Chart -->
+        <div class="page phonics-chart-page" data-page="3">
+            <h2>Sounds in This Book</h2>
+
+            <div class="new-sounds">
+                <h3>New sounds you're learning:</h3>
+                <div class="grapheme-grid highlighted">
+                    {{NEW_GRAPHEMES}}
+                </div>
+            </div>
+
+            <div class="known-sounds">
+                <h3>Sounds you know:</h3>
+                <div class="grapheme-grid">
+                    {{KNOWN_GRAPHEMES}}
+                </div>
+            </div>
+        </div>
+
+        <!-- Pages 4-11: Story Pages -->
+        <div class="page story-page" data-page="4">
+            <div class="illustration-area">
+                <img src="{{PAGE_1_IMAGE}}" alt="Story illustration page 1">
+            </div>
+            <div class="text-area">
+                <p>{{PAGE_1_TEXT}}</p>
+            </div>
+            <div class="page-number">4</div>
+        </div>
+
+        <div class="page story-page" data-page="5">
+            <div class="illustration-area">
+                <img src="{{PAGE_2_IMAGE}}" alt="Story illustration page 2">
+            </div>
+            <div class="text-area">
+                <p>{{PAGE_2_TEXT}}</p>
+            </div>
+            <div class="page-number">5</div>
+        </div>
+
+        <div class="page story-page" data-page="6">
+            <div class="illustration-area">
+                <img src="{{PAGE_3_IMAGE}}" alt="Story illustration page 3">
+            </div>
+            <div class="text-area">
+                <p>{{PAGE_3_TEXT}}</p>
+            </div>
+            <div class="page-number">6</div>
+        </div>
+
+        <div class="page story-page" data-page="7">
+            <div class="illustration-area">
+                <img src="{{PAGE_4_IMAGE}}" alt="Story illustration page 4">
+            </div>
+            <div class="text-area">
+                <p>{{PAGE_4_TEXT}}</p>
+            </div>
+            <div class="page-number">7</div>
+        </div>
+
+        <div class="page story-page" data-page="8">
+            <div class="illustration-area">
+                <img src="{{PAGE_5_IMAGE}}" alt="Story illustration page 5">
+            </div>
+            <div class="text-area">
+                <p>{{PAGE_5_TEXT}}</p>
+            </div>
+            <div class="page-number">8</div>
+        </div>
+
+        <div class="page story-page" data-page="9">
+            <div class="illustration-area">
+                <img src="{{PAGE_6_IMAGE}}" alt="Story illustration page 6">
+            </div>
+            <div class="text-area">
+                <p>{{PAGE_6_TEXT}}</p>
+            </div>
+            <div class="page-number">9</div>
+        </div>
+
+        <div class="page story-page" data-page="10">
+            <div class="illustration-area">
+                <img src="{{PAGE_7_IMAGE}}" alt="Story illustration page 7">
+            </div>
+            <div class="text-area">
+                <p>{{PAGE_7_TEXT}}</p>
+            </div>
+            <div class="page-number">10</div>
+        </div>
+
+        <div class="page story-page" data-page="11">
+            <div class="illustration-area">
+                <img src="{{PAGE_8_IMAGE}}" alt="Story illustration page 8">
+            </div>
+            <div class="text-area">
+                <p>{{PAGE_8_TEXT}}</p>
+            </div>
+            <div class="page-number">11</div>
+        </div>
+
+        <!-- Page 12: Green Words -->
+        <div class="page green-words-page" data-page="12">
+            <h2 class="green-header">Green Words</h2>
+            <p class="subtitle">Words you can sound out</p>
+            <div class="word-grid green-grid">
+                {{GREEN_WORDS_HTML}}
+            </div>
+            <div class="page-number">12</div>
+        </div>
+
+        <!-- Page 13: Red Words -->
+        <div class="page red-words-page" data-page="13">
+            <h2 class="red-header">Red Words</h2>
+            <p class="subtitle">Tricky words to learn</p>
+            <div class="word-grid red-grid">
+                {{RED_WORDS_HTML}}
+            </div>
+            <div class="page-number">13</div>
+        </div>
+
+        <!-- Page 14: Questions -->
+        <div class="page questions-page" data-page="14">
+            <h2>Questions to Talk About</h2>
+            <div class="questions-list">
+                <div class="question">
+                    <span class="question-number">1</span>
+                    <p>{{QUESTION_1}}</p>
+                </div>
+                <div class="question">
+                    <span class="question-number">2</span>
+                    <p>{{QUESTION_2}}</p>
+                </div>
+                <div class="question">
+                    <span class="question-number">3</span>
+                    <p>{{QUESTION_3}}</p>
+                </div>
+                <div class="question">
+                    <span class="question-number">4</span>
+                    <p>{{QUESTION_4}}</p>
+                </div>
+            </div>
+            <div class="page-number">14</div>
+        </div>
+
+        <!-- Page 15: Writing Practice -->
+        <div class="page worksheet-page" data-page="15">
+            <h2>Writing Practice</h2>
+            <div class="worksheet-instruction">
+                <p>{{WORKSHEET_INSTRUCTION}}</p>
+            </div>
+            <div class="worksheet-content">
+                {{WORKSHEET_CONTENT_HTML}}
+            </div>
+            <div class="page-number">15</div>
+        </div>
+
+        <!-- Page 16: Back Cover -->
+        <div class="page back-cover-page" data-page="16">
+            <div class="back-content">
+                <h3>Tricky Words in This Book</h3>
+                <div class="tricky-words-summary">
+                    {{TRICKY_WORDS_SUMMARY}}
+                </div>
+                <div class="level-indicator">
+                    <span class="level-label">Level {{LEVEL_NUMBER}}</span>
+                    <span class="level-name">{{LEVEL_NAME}}</span>
+                </div>
+                <div class="logo">
+                    <p class="brand-name">MyPhonicsBooks</p>
+                    <p class="website">myphonicsbooks.com</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

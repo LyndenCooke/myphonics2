@@ -1,0 +1,67 @@
+/* MyPhonicsBooks - Print Styles */
+/* Ensures correct rendering when converting HTML to PDF */
+
+@page {
+    size: A4 landscape;
+    margin: 0;
+}
+
+@media print {
+    html, body {
+        width: 297mm;
+        height: 210mm;
+        margin: 0;
+        padding: 0;
+    }
+
+    .page {
+        width: 297mm;
+        height: 210mm;
+        page-break-after: always;
+        page-break-inside: avoid;
+        overflow: hidden;
+    }
+
+    /* Ensure images print at full quality */
+    img {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Ensure backgrounds print */
+    .cover-page,
+    .back-cover-page {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    /* Remove any browser chrome */
+    @page {
+        margin: 0;
+    }
+
+    /* Hide screen-only elements */
+    .no-print {
+        display: none !important;
+    }
+}
+
+/* ===== Booklet Imposition Notes ===== */
+/*
+ * For A4 landscape folding to A5 booklet:
+ *
+ * Sheet 1 Front: Page 16 (left) | Page 1 (right)
+ * Sheet 1 Back:  Page 2 (left)  | Page 15 (right)
+ * Sheet 2 Front: Page 14 (left) | Page 3 (right)
+ * Sheet 2 Back:  Page 4 (left)  | Page 13 (right)
+ * Sheet 3 Front: Page 12 (left) | Page 5 (right)
+ * Sheet 3 Back:  Page 6 (left)  | Page 11 (right)
+ * Sheet 4 Front: Page 10 (left) | Page 7 (right)
+ * Sheet 4 Back:  Page 8 (left)  | Page 9 (right)
+ *
+ * This reordering is handled by the assembly script,
+ * not by CSS. The HTML renders pages in reading order (1-16),
+ * and the script reorders for imposition.
+ */
